@@ -1,0 +1,94 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Add Student
+{% endblock %}
+
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <h2 class="mb-4">Add Student</h2>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <div class="mb-3">
+            <label>Student Name</label>
+
+            <input
+                type="text"
+                name="name"
+                class="form-control"
+                placeholder="Enter student name"
+                required
+            >
+        </div>
+
+
+        <div class="mb-3">
+            <label>Email</label>
+
+            <input
+                type="email"
+                name="email"
+                class="form-control"
+                placeholder="Enter email"
+                required
+            >
+        </div>
+
+
+        <div class="mb-3">
+            <label>Age</label>
+
+            <input
+                type="number"
+                name="age"
+                class="form-control"
+                placeholder="Enter age"
+                required
+            >
+        </div>
+
+
+        <div class="mb-3">
+            <label>Phone</label>
+
+            <input
+                type="text"
+                name="phone"
+                class="form-control"
+                placeholder="Enter phone"
+                required
+            >
+        </div>
+
+
+        <div class="mb-3">
+            <label>Address</label>
+
+            <textarea
+                name="address"
+                class="form-control"
+                placeholder="Enter address"
+                required
+            ></textarea>
+        </div>
+
+
+        <button
+            type="submit"
+            class="btn btn-primary">
+
+            Add Student
+
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}
